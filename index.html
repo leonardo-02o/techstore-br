@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechStore BR — Fones de Ouvido, Acessórios e Informática</title>
+  <meta name="description" content="A TechStore BR é uma loja de tecnologia especializada em fones de ouvido, acessórios e equipamentos de informática. Atendimento em Brasília e envio para todo o Brasil com Pix, cartão e suporte via WhatsApp.">
+  <meta property="og:title" content="TechStore BR — Tecnologia, Áudio e Informática">
+  <meta property="og:description" content="Fones de ouvido, acessórios e equipamentos de informática com entrega rápida em Brasília e envio para todo o Brasil. Pague no Pix ou cartão com suporte pelo WhatsApp.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230F4C81'/%3E%3Cpath d='M8 10h16v3.2h-6.2V23h-3.6v-9.8H8V10z' fill='%23FFFFFF'/%3E%3Ccircle cx='23' cy='21.5' r='2.5' fill='%2310B981'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#catalogo">Ir para o catálogo</a>
+
+  <!-- Top Utility Bar -->
+  <div class="utility-bar">
+    <div class="container utility-bar__inner">
+      <p class="utility-bar__item">
+        <strong>Brasília (DF)</strong> entrega expressa &bull; Envio com rastreio para todo o Brasil
+      </p>
+      <div class="utility-bar__right">
+        <span class="utility-bar__pill">5% OFF no Pix</span>
+        <span class="utility-bar__sep" aria-hidden="true">|</span>
+        <span>Até 10x sem juros no cartão</span>
+        <span class="utility-bar__sep" aria-hidden="true">|</span>
+        <a href="#atendimento" class="utility-bar__link">Suporte via WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header__inner">
+      <a href="#topo" class="brand" aria-label="TechStore BR - Início">
+        <span class="brand__mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="7" fill="#0F4C81"/>
+            <path d="M8 10H24V13.2H17.8V23H14.2V13.2H8V10Z" fill="#FFFFFF"/>
+            <circle cx="23" cy="21.5" r="2.5" fill="#10B981"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">TechStore <span>BR</span></span>
+          <span class="brand__sub">Brasília &bull; Todo o Brasil</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="#catalogo" class="main-nav__link" data-nav-category="all">Catálogo</a>
+        <a href="#catalogo" class="main-nav__link" data-nav-category="fones">Fones de Ouvido</a>
+        <a href="#catalogo" class="main-nav__link" data-nav-category="acessorios">Acessórios</a>
+        <a href="#catalogo" class="main-nav__link" data-nav-category="informatica">Informática</a>
+        <a href="#vantagens" class="main-nav__link">Entrega &amp; Pix</a>
+        <a href="#atendimento" class="main-nav__link">Atendimento</a>
+      </nav>
+
+      <div class="header__actions">
+        <label class="search-field" for="header-search-input">
+          <svg class="search-field__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <input
+            type="search"
+            id="header-search-input"
+            class="search-field__input"
+            placeholder="Buscar fone, teclado, SSD..."
+            autocomplete="off"
+          >
+        </label>
+
+        <button
+          type="button"
+          id="cart-toggle-btn"
+          class="cart-button"
+          aria-label="Abrir carrinho de compras"
+          aria-controls="cart-drawer"
+          aria-expanded="false"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+            <path d="M3 6h18"></path>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="cart-button__label">Sacola</span>
+          <span class="cart-button__count" id="cart-count-badge">0</span>
+        </button>
+
+        <button
+          type="button"
+          id="mobile-menu-btn"
+          class="mobile-menu-btn"
+          aria-label="Abrir menu"
+          aria-expanded="false"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <div class="container mobile-nav__inner">
+        <a href="#catalogo" class="mobile-nav__link" data-nav-category="all">Todo o Catálogo</a>
+        <a href="#catalogo" class="mobile-nav__link" data-nav-category="fones">Fones de Ouvido</a>
+        <a href="#catalogo" class="mobile-nav__link" data-nav-category="acessorios">Acessórios</a>
+        <a href="#catalogo" class="mobile-nav__link" data-nav-category="informatica">Informática</a>
+        <a href="#vantagens" class="mobile-nav__link">Entrega &amp; Pagamento</a>
+        <a href="#atendimento" class="mobile-nav__link">Suporte via WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="topo">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="eyebrow">Loja de Tecnologia &bull; Brasília — DF</p>
+          <h1 class="hero__title">
+            Fones de ouvido, acessórios e equipamentos de informática com entrega ágil para todo o Brasil.
+          </h1>
+          <p class="hero__description">
+            A TechStore BR seleciona equipamentos confiáveis para trabalho, estudo e entretenimento. Compre com 5% de desconto no Pix ou em até 10x sem juros no cartão, com atendimento humano direto pelo WhatsApp.
+          </p>
+
+          <div class="hero__cta-row">
+            <a href="#catalogo" class="btn btn--primary" id="hero-catalog-cta">
+              Explorar catálogo
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <button type="button" class="btn btn--whatsapp" id="hero-whatsapp-cta">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z"></path>
+              </svg>
+              Falar no WhatsApp
+            </button>
+          </div>
+
+          <dl class="hero__metrics">
+            <div class="hero__metric">
+              <dt>Pagamento</dt>
+              <dd>Pix (5% OFF) &amp; Cartão</dd>
+            </div>
+            <div class="hero__metric">
+              <dt>Brasília e DF</dt>
+              <dd>Entrega expressa</dd>
+            </div>
+            <div class="hero__metric">
+              <dt>Envio Nacional</dt>
+              <dd>Todo o Brasil com rastreio</dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="hero__media">
+          <img
+            src="./assets/hero-setup.jpg"
+            alt="Seleção de equipamentos TechStore BR: fone over-ear sem fio, teclado mecânico compacto, mouse ergonômico e hub USB-C"
+            width="1400"
+            height="1050"
+            loading="eager"
+          >
+          <figcaption class="hero__caption">
+            <span>Curadoria de áudio &amp; setup</span>
+            <span>Garantia e nota fiscal</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Quick CEP Shipping Estimator Strip -->
+    <section class="cep-strip" aria-label="Simulador de frete por CEP">
+      <div class="container cep-strip__inner">
+        <div class="cep-strip__text">
+          <h2>Calcule prazo e frete para seu CEP</h2>
+          <p>Informe seu CEP para consultar entrega expressa em Brasília (DF) ou envio nacional.</p>
+        </div>
+        <form class="cep-form" id="hero-cep-form" novalidate>
+          <label for="hero-cep-input" class="sr-only">Digite seu CEP</label>
+          <input
+            type="text"
+            id="hero-cep-input"
+            class="cep-form__input"
+            placeholder="Ex: 70040-010"
+            inputmode="numeric"
+            maxlength="9"
+            autocomplete="postal-code"
+          >
+          <button type="submit" class="btn btn--secondary" id="hero-cep-btn">Consultar</button>
+        </form>
+        <div class="cep-result" id="hero-cep-result" aria-live="polite">
+          <span class="cep-result__hint">Dica: teste um CEP de Brasília (<code>70040-010</code>) ou de outro estado (<code>01310-100</code>).</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Catalog Section -->
+    <section class="catalog-section" id="catalogo">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Catálogo TechStore BR</p>
+            <h2 class="section-title">Produtos em destaque</h2>
+          </div>
+          <p class="section-subtitle">
+            Estoque pronto para despacho a partir de Brasília. Clique em qualquer item para especificações técnicas, cálculo de frete e atendimento rápido.
+          </p>
+        </div>
+
+        <div class="catalog-toolbar">
+          <div class="category-tabs" id="category-tabs" role="tablist" aria-label="Filtrar por categoria">
+            <button type="button" role="tab" class="category-tab is-active" data-category="all" aria-selected="true" id="tab-all">
+              Todos <span class="tab-count" data-count-for="all">8</span>
+            </button>
+            <button type="button" role="tab" class="category-tab" data-category="fones" aria-selected="false" id="tab-fones">
+              Fones de Ouvido <span class="tab-count" data-count-for="fones">2</span>
+            </button>
+            <button type="button" role="tab" class="category-tab" data-category="acessorios" aria-selected="false" id="tab-acessorios">
+              Acessórios <span class="tab-count" data-count-for="acessorios">2</span>
+            </button>
+            <button type="button" role="tab" class="category-tab" data-category="informatica" aria-selected="false" id="tab-informatica">
+              Informática <span class="tab-count" data-count-for="informatica">4</span>
+            </button>
+          </div>
+
+          <div class="catalog-controls">
+            <span class="catalog-count" id="catalog-result-count" aria-live="polite">8 produtos</span>
+            <label class="sort-control" for="sort-select">
+              <span class="sort-control__label">Ordenar:</span>
+              <select id="sort-select" class="sort-control__select">
+                <option value="featured">Destaques</option>
+                <option value="price-asc">Menor preço</option>
+                <option value="price-desc">Maior preço</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <div class="product-grid" id="product-grid" aria-live="polite">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+
+        <div class="empty-state" id="catalog-empty" hidden>
+          <h3>Nenhum produto encontrado</h3>
+          <p>Não encontramos itens para sua busca atual. Tente outro termo ou volte para todas as categorias.</p>
+          <button type="button" class="btn btn--secondary" id="reset-filters-btn">Limpar filtros</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pillars / Why TechStore BR -->
+    <section class="pillars-section" id="vantagens">
+      <div class="container">
+        <div class="section-header section-header--compact">
+          <div>
+            <p class="eyebrow">Por que escolher a TechStore BR</p>
+            <h2 class="section-title">Compra simples, pagamento flexível e suporte real</h2>
+          </div>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <div class="pillar-card__index">01</div>
+            <h3>Brasília &amp; todo o Brasil</h3>
+            <p>
+              Operação baseada em Brasília (DF) com entrega expressa para o Distrito Federal e envio embalado com código de rastreio para todos os estados brasileiros.
+            </p>
+            <ul class="pillar-list">
+              <li>Despacho no mesmo dia para pedidos confirmados até 15h</li>
+              <li>Entrega expressa no DF e envio nacional via Correios/transportadora</li>
+            </ul>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-card__index">02</div>
+            <h3>Pagamento via Pix e Cartão</h3>
+            <p>
+              Escolha a forma mais conveniente: confirmação instantânea com 5% de desconto no Pix ou parcelamento em até 10x sem juros nos principais cartões de crédito.
+            </p>
+            <ul class="pillar-list">
+              <li>5% OFF automático no Pix com liberação imediata</li>
+              <li>Aceitamos Visa, Mastercard, Elo e Hipercard</li>
+            </ul>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-card__index">03</div>
+            <h3>Suporte pelo WhatsApp</h3>
+            <p>
+              Dúvida sobre compatibilidade do hub USB-C, layout do teclado ou melhor fone para reuniões? Nossa equipe atende diretamente pelo WhatsApp antes e depois da compra.
+            </p>
+            <ul class="pillar-list">
+              <li>Consultoria técnica rápida sem robôs infinitos</li>
+              <li>Acompanhamento de entrega e suporte de garantia</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Support & FAQ Section -->
+    <section class="support-section" id="atendimento">
+      <div class="container support-grid">
+        <div class="support-panel">
+          <p class="eyebrow">Atendimento &amp; Pós-venda</p>
+          <h2 class="section-title">Precisa de ajuda para escolher o equipamento ideal?</h2>
+          <p class="support-panel__copy">
+            Converse com um especialista da TechStore BR pelo WhatsApp para tirar dúvidas técnicas, consultar retirada em Brasília ou montar um kit completo para home office.
+          </p>
+
+          <div class="support-meta">
+            <div class="support-meta__item">
+              <span class="support-meta__label">Base de operação</span>
+              <strong>Brasília — DF (envio para todo o Brasil)</strong>
+            </div>
+            <div class="support-meta__item">
+              <span class="support-meta__label">Horário de atendimento</span>
+              <strong>Seg a Sex, 9h às 19h &bull; Sáb, 9h às 14h</strong>
+            </div>
+            <div class="support-meta__item">
+              <span class="support-meta__label">Canal direto</span>
+              <strong>WhatsApp Comercial (Atendimento rápido)</strong>
+            </div>
+          </div>
+
+          <div class="support-panel__actions">
+            <button type="button" class="btn btn--whatsapp" id="support-whatsapp-btn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z"></path>
+              </svg>
+              Iniciar conversa no WhatsApp
+            </button>
+          </div>
+        </div>
+
+        <div class="faq-list" aria-label="Perguntas frequentes">
+          <h3 class="faq-list__heading">Perguntas frequentes</h3>
+
+          <details class="faq-item" open>
+            <summary class="faq-item__question">Como funciona a entrega em Brasília e nos demais estados?</summary>
+            <p class="faq-item__answer">
+              Para Brasília e regiões administrativas do DF (CEPs 70000 a 73999), oferecemos entrega expressa no mesmo dia ou próximo dia útil. Para todo o restante do Brasil, enviamos via Correios (SEDEX/PAC) ou transportadora parceira com código de rastreamento.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-item__question">Quais são as formas de pagamento aceitas?</summary>
+            <p class="faq-item__answer">
+              Aceitamos Pix com 5% de desconto instantâneo e cartões de crédito (Visa, Mastercard, Elo e Hipercard) em até 10x sem juros. Você também pode solicitar link de pagamento seguro diretamente pelo nosso WhatsApp.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-item__question">Os produtos possuem garantia e nota fiscal?</summary>
+            <p class="faq-item__answer">
+              Sim. Todos os fones de ouvido, acessórios e equipamentos de informática acompanham nota fiscal e garantia de até 12 meses, com suporte direto pela nossa equipe em caso de troca ou assistência.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-item__question">Posso tirar dúvidas de compatibilidade antes de comprar?</summary>
+            <p class="faq-item__answer">
+              Com certeza. Basta clicar em "Perguntar no WhatsApp" em qualquer produto do catálogo para enviar o modelo já preenchido para nossa equipe técnica validar compatibilidade com Windows, macOS, Linux, Android ou iOS.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#topo" class="brand brand--footer">
+          <span class="brand__mark" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 32 32" fill="none">
+              <rect width="32" height="32" rx="7" fill="#0F4C81"/>
+              <path d="M8 10H24V13.2H17.8V23H14.2V13.2H8V10Z" fill="#FFFFFF"/>
+              <circle cx="23" cy="21.5" r="2.5" fill="#10B981"/>
+            </svg>
+          </span>
+          <span class="brand__name">TechStore <span>BR</span></span>
+        </a>
+        <p class="footer__desc">
+          Loja de tecnologia especializada em fones de ouvido, acessórios e equipamentos de informática. Atendemos clientes em Brasília e em todo o Brasil.
+        </p>
+      </div>
+
+      <div class="footer__col">
+        <h4>Categorias</h4>
+        <ul>
+          <li><a href="#catalogo" data-nav-category="fones">Fones de Ouvido</a></li>
+          <li><a href="#catalogo" data-nav-category="acessorios">Acessórios</a></li>
+          <li><a href="#catalogo" data-nav-category="informatica">Equipamentos de Informática</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Pagamento &amp; Envio</h4>
+        <div class="payment-badges">
+          <span class="payment-badge payment-badge--pix">Pix 5% OFF</span>
+          <span class="payment-badge">Visa</span>
+          <span class="payment-badge">Mastercard</span>
+          <span class="payment-badge">Elo</span>
+        </div>
+        <p class="footer__note">Brasília — DF &bull; Entregas para todo o Brasil</p>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>&copy; <span id="current-year">2026</span> TechStore BR. Comércio varejista de equipamentos de informática e eletrônicos.</p>
+      <p class="footer__proto-note">Protótipo demonstrativo de loja online</p>
+    </div>
+  </footer>
+
+  <!-- Product Quick-View Modal -->
+  <div class="modal-backdrop" id="product-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-product-title">
+    <div class="modal-dialog">
+      <button type="button" class="icon-close-btn modal-dialog__close" id="modal-close-btn" aria-label="Fechar detalhes do produto">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M18 6 6 18"></path>
+          <path d="m6 6 12 12"></path>
+        </svg>
+      </button>
+
+      <div class="modal-product" id="modal-product-content">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- WhatsApp / Quick Inquiry Modal -->
+  <div class="modal-backdrop" id="whatsapp-modal" hidden role="dialog" aria-modal="true" aria-labelledby="whatsapp-modal-title">
+    <div class="modal-dialog modal-dialog--compact">
+      <button type="button" class="icon-close-btn modal-dialog__close" id="whatsapp-modal-close" aria-label="Fechar janela do WhatsApp">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M18 6 6 18"></path>
+          <path d="m6 6 12 12"></path>
+        </svg>
+      </button>
+      <div class="wa-modal">
+        <p class="eyebrow eyebrow--green">Atendimento TechStore BR</p>
+        <h3 id="whatsapp-modal-title">Mensagem pronta para WhatsApp</h3>
+        <p class="wa-modal__sub">Revise ou edite sua mensagem antes de abrir o WhatsApp ou copie para enviar diretamente.</p>
+        <label for="wa-message-textarea" class="sr-only">Mensagem para WhatsApp</label>
+        <textarea id="wa-message-textarea" class="wa-modal__textarea" rows="6"></textarea>
+        <div class="wa-modal__actions">
+          <button type="button" class="btn btn--secondary" id="wa-copy-btn">Copiar mensagem</button>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp" id="wa-open-link">
+            Abrir no WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide-Over Shopping Cart Drawer -->
+  <div class="drawer-backdrop" id="cart-backdrop" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Sacola de compras" aria-hidden="true">
+    <div class="cart-drawer__header">
+      <div>
+        <h2>Sua sacola</h2>
+        <p id="cart-drawer-subtitle">0 itens selecionados</p>
+      </div>
+      <button type="button" class="icon-close-btn" id="cart-close-btn" aria-label="Fechar sacola">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M18 6 6 18"></path>
+          <path d="m6 6 12 12"></path>
+        </svg>
+      </button>
+    </div>
+
+    <div class="cart-drawer__body" id="cart-items-container">
+      <!-- Populated dynamically -->
+    </div>
+
+    <div class="cart-drawer__footer" id="cart-footer" hidden>
+      <!-- Payment method switch -->
+      <div class="payment-selector" role="radiogroup" aria-label="Forma de pagamento">
+        <button type="button" class="payment-option is-selected" data-payment="pix" id="pay-option-pix" aria-pressed="true">
+          <span class="payment-option__title">Pix</span>
+          <span class="payment-option__tag">5% OFF</span>
+        </button>
+        <button type="button" class="payment-option" data-payment="card" id="pay-option-card" aria-pressed="false">
+          <span class="payment-option__title">Cartão</span>
+          <span class="payment-option__tag">Até 10x s/ juros</span>
+        </button>
+      </div>
+
+      <!-- Cart CEP input -->
+      <form class="cart-cep" id="cart-cep-form" novalidate>
+        <label for="cart-cep-input" class="sr-only">CEP para cálculo de frete</label>
+        <input
+          type="text"
+          id="cart-cep-input"
+          class="cart-cep__input"
+          placeholder="CEP (ex: 70040-010)"
+          inputmode="numeric"
+          maxlength="9"
+        >
+        <button type="submit" class="btn btn--ghost btn--sm" id="cart-cep-btn">Calcular frete</button>
+      </form>
+      <p class="cart-cep__status" id="cart-cep-status" aria-live="polite"></p>
+
+      <!-- Totals -->
+      <div class="cart-summary">
+        <div class="cart-summary__row">
+          <span>Subtotal</span>
+          <span id="cart-subtotal">R$ 0,00</span>
+        </div>
+        <div class="cart-summary__row cart-summary__row--discount" id="cart-discount-row">
+          <span>Desconto Pix (5%)</span>
+          <span id="cart-discount">- R$ 0,00</span>
+        </div>
+        <div class="cart-summary__row">
+          <span>Frete</span>
+          <span id="cart-shipping">A calcular</span>
+        </div>
+        <div class="cart-summary__row cart-summary__row--total">
+          <span>Total</span>
+          <strong id="cart-total">R$ 0,00</strong>
+        </div>
+        <p class="cart-summary__installment" id="cart-installment-note"></p>
+      </div>
+
+      <!-- Simulated Pix Box (shown when checkout initiated) -->
+      <div class="checkout-box" id="checkout-box" hidden>
+        <div id="checkout-box-content"></div>
+      </div>
+
+      <div class="cart-drawer__cta-stack">
+        <button type="button" class="btn btn--primary btn--full" id="checkout-primary-btn">
+          Gerar resumo / Pagar com Pix
+        </button>
+        <button type="button" class="btn btn--whatsapp btn--full" id="checkout-whatsapp-btn">
+          Finalizar pedido no WhatsApp
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
